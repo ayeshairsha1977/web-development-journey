@@ -7,6 +7,6 @@ async function loadComponent(id, file) {
     document.getElementById(id).innerHTML = html;
 }
 
-loadComponent("nav", "/dashborad/components/navbar.html");
-loadComponent("slidebar","/dashborad/components/slidebar.html")
-loadComponent("maincontainder","/dashborad/components/maincontainer.html")
+loadComponent("nav", "./components/navbar.html");
+loadComponent("slidebar","./components/slidebar.html")
+loadComponent("maincontainder","./components/maincontainer.html")
