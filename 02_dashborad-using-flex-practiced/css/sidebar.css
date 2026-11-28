@@ -1,0 +1,68 @@
+.slidebar{
+    width: 100%;
+    height: 100%;
+    background-color: #f6fbff;
+    /* overflow: hidden; */
+}
+.slidebar {
+    width: 100%;
+    height: 100%;
+}
+
+.slidebar aside {
+    width: 100%;
+    height: 100%;
+}
+
+.slidebar nav {
+    width: 100%;
+    height: 60%;
+}
+
+.slidebar ul{
+    list-style: none;
+    width:100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.dashboard-item{
+    width: 100%;
+    display: flex;
+    gap:10px;
+    color:grey;
+}
+.dashboard-item .icon{
+    fill:black;
+}
+.sleceted-tab{
+    background-color: rgb(179, 195, 255);
+    border-radius: 10px;
+    padding: 10px;
+    color:blue;
+}
+.sleceted-tab .icon{
+    fill:blue;
+}
+.foot-dec{
+    width: inherit;
+    height: 40%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:grey;
+}
+.foot-dec .box{
+    height: 25%;
+    width:80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    background-color: rgb(203, 215, 255);
+}
+.foot-dec svg{
+    fill:grey;
+}

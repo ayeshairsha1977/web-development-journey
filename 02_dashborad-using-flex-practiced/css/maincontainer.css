@@ -1,0 +1,106 @@
+.maincontainder{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(248, 248, 255);
+}
+.main-card{
+    flex:1;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.main-profile{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.progress{
+    flex:3;
+    background-color: palegoldenrod;
+}
+
+.m-card{
+    width:30%;
+    height: 80%;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.m-card.student{
+    background-color: rgb(151, 227, 255);
+}
+.m-card.course{
+    background-color: rgb(199, 255, 216);
+}
+.m-card.pending{
+    background-color: rgb(255, 224, 168);
+}
+
+.m-picture{
+    /* border: 2px solid red; */
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    margin: 10px;
+    background-image: url(/assets/me.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+   
+}
+.m-information{
+    flex:4;
+}
+.m-follow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height: 100%;
+    flex:2;
+}
+
+.m-information h6{
+    color:grey;
+}
+
+#follow-buttong{
+    width: 90%;
+    height: 27%;
+    background-color: rgb(96, 173, 244);
+    color:white;
+    font-size:medium;
+    font-weight: bold;
+}
+.m-card .text {
+    font-size:medium;
+}
+.main-card-icon.totoal-student,.m-card .text .under1 {
+    fill:blue;
+    color:blue;
+}
+.main-card-icon.course,.m-card .text .under2{
+    fill:green;
+    color:green;
+}
+.main-card-icon.completion-rate,.m-card .text .under3{
+    fill:brown;
+    color:brown;
+}
+.main-card-icon{
+    width: 50px;
+    height: 50px;
+    flex: 1;
+}
+.text{
+    flex:2;
+}
+.num{
+    font-size: 30px;
+    font-weight: bold;
+}
