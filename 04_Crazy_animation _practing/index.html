@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            border: 2px solid red;
+            background-color: antiquewhite;
+            position:relative;
+        }
+        .pulse-box{
+            position: relative;
+            top:100px;
+            left:100px;
+            width: 150px;
+            height: 60px;
+            border:2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(147, 144, 144);
+            animation: pulse 1s ease infinite;  
+            
+        }
+        @keyframes pulse {
+            50%{
+                transform: scale(1.1);
+                box-shadow: 0 0 15px yellow;
+            }
+        }
+
+        .typing-box{
+            position: relative;
+            top:150px;
+            left:100px;
+            width: 150px;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: larger;
+            animation: typing 3s steps(13) infinite;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        @keyframes typing {
+            from{
+                width:0;
+            }
+            to{
+                width:14ch;
+            }
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="pulse-box">Pulse Buttton</div>
+        <div class="typing-box">Web Developer</div>
+
+    </div>
+</body>
+</html>
